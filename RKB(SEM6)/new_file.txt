@@ -1,0 +1,6 @@
+@Roll@Names@Maths@English
+0@1@Ram@18@12
+1@2@Shyam@11@21
+2@3@Jadu@22@22
+3@4@Madhu@13@43
+4@5@Lalit@43@32

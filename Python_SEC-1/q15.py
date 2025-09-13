@@ -1,0 +1,11 @@
+"""
+Given a dictionary representing a book, modify the code to add a new key-value pair for the
+publication year.
+b o o k i n f o = {’ t i t l e ’ : ’ The Great Gatsby ’ , ’ a u t h o r ’ : ’F . S c o t t F i t z g e r a l d ’ }
+# Add t h e p u b l i c a t i o n y e a r t o t h e d i c t i o n a r y
+p r i n t ( ‘ Updated Book I n f o r m a t i o n : ’ , b o o k i n f o 
+"""
+
+book_info = {"title": "The Great Gatsby", "author": "F. Scott Fitzgerald"}
+book_info["publication_year"] = 1925
+print("Updated Book Information:", book_info)

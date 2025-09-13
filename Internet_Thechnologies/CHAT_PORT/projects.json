@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Project 1",
+        "description": "A Python script that automates tasks.",
+        "link": "https://github.com/yourusername/project1"
+    },
+    {
+        "name": "Project 2",
+        "description": "A web app built with Flask.",
+        "link": "https://github.com/yourusername/project2"
+    }
+]

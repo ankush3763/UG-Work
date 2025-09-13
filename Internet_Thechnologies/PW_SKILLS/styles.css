@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(93, 193, 96);
+}
+p{
+    background-color: black;
+    color: blanchedalmond;
+}
+
+classes
+.line2{
+    background-color: blueviolet;
+    font-size: 20px ;
+}
+
+/* Attribute selector */
+input[type="text"]{
+    padding: 10px;
+    background-color: #181616;
+    color: aliceblue;
+}
+
+/* Psedudo Selector */
+button:hover{
+    background-color: #c91f1f;
+    margin: 10px;
+    /* border:2px solid rgb(228, 214, 214) */
+    /* border:2px dotted rgb(228, 214, 214) */
+    border:2px dashed rgb(228, 214, 214)
+}
+
+/* Selector list */
+h1,p{
+    background-color: burlywood;
+}
+

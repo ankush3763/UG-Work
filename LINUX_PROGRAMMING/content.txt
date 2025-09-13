@@ -1,0 +1,5 @@
+NAME
+       mkfifo - make FIFOs (named pipes)
+
+SYNOPSIS
+       mkfifo [OPTION]... NAME...

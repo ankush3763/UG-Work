@@ -1,0 +1,4 @@
+1. python -m venv quantum_env
+2. .\quantum_env\Scripts\Activate.ps1
+3. pip install flask pennylane matplotlib numpy
+4. python app.py

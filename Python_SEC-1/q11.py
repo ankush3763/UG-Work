@@ -1,0 +1,17 @@
+""""
+The following code contains an error related to division by zero. Modify the code to handle
+this error gracefully.
+n u m e ra t o r = i n t ( i n p u t ( ‘ E n t e r t h e n um e r a t o r : ’ ) )
+d e n o m i n a t o r = i n t ( i n p u t ( ‘ E n t e r t h e d e n o m i n a t o r : ’ ) )
+r e s u l t = n u m e r a t o r / d e n o m i n a t o r
+p r i n t ( ‘ The r e s u l t o f t h e d i v i s i o n i s : ’ , r e s u l t )
+"""
+
+numerator=int(input("Enter your numerator: "))
+denominator=int(input("Enter your denominator: "))
+
+try:
+    result = numerator/denominator
+    print("Result : ",result)
+except ZeroDivisionError as e :
+    print("You can't devide a number by zero.")
